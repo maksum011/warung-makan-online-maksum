@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warung Makan Online</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+</head>
+
+<body>
+   <header>
+        <h1>Selamat Datang di Warung Makan Online Maksum</h1>
+        <p>Pesan makanan favoritmu dengan mudah!</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#tentang">Tentang Kami</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <section id="menu">
+        <h2>Menu Makanan</h2>
+        <ul>
+            <li>Nasi Goreng Spesial - Rp15.000</li>
+            <li>Mie Ayam - Rp12.000</li>
+            <li>Ayam Geprek - Rp18.000</li>
+        </ul>
+    </section>
+
+    <section id="tentang">
+        <h2>Tentang Kami</h2>
+        <p>Kami adalah warung makan online yang menyediakan makanan rumahan dengan harga terjangkau dan rasa nikmat.</p>
+    </section>
+
+    <section id="kontak">
+        <h2>Hubungi Kami</h2>
+        <p>WhatsApp: 081244914446</p>
+        <p>Instagram: @warungmakanonline</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Warung Makan Online. All rights reserved.</p>
+    </footer>
+ 
+<script>
+    // Saat form disubmit, jalankan fungsi ini
+    document.getElementById("formPemesanan").addEventListener("submit", function(event) {
+        event.preventDefault(); // Mencegah form reload halaman
+
+        const nama = document.getElementById("nama").value;
+        const makanan = document.getElementById("makanan").value;
+
+        // Tampilkan pesan konfirmasi
+        alert("Terima kasih, " + nama + "! Pesanan Anda untuk '" + makanan + "' sedang diproses.");
+        
+        // Reset form setelah submit
+        this.reset();
+    });
+</script>
+
+</body>
+</html>
